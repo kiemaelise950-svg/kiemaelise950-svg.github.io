@@ -1,0 +1,6 @@
+# Tahoe Kit — robots.txt à la racine de l'hôte GitHub Pages
+# (Google ne lit que /robots.txt à la racine de l'hôte, pas celui du sous-dossier /tahoe-kit/.)
+User-agent: *
+Allow: /
+
+Sitemap: https://kiemaelise950-svg.github.io/tahoe-kit/sitemap-tahoe-kit.xml
